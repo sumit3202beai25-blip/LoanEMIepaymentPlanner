@@ -1,0 +1,5 @@
+bin/
+out/
+.settings/
+.DS_Store
+*.class
